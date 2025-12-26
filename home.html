@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SRI SHAKTHI GANAPATHI COTTON MILLS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+
+  <body>
+    <button class="chat-button" onclick="toggleChat()">💬 Chat</button>
+
+    <!-- Chatbot Container -->
+     
+    <div class="chat-container" id="chatContainer">
+      <div class="chat-header">AI Assistant 🤖</div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type a message..." />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+    <nav class="navbar">
+      <div class="navdiv">
+        <div class="logo" style="margin-top:0px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Z96U2bcHjINIG5_rNoAjua0jkKgZknbrVcBde6OTqs-x06MZpkwUrc81UzgM0MCfH8s&usqp=CAU" alt="logo" style="width:100px;" /></div>
+        <ul>
+          <li><a href="home.html">HOME</a></li>
+          <li><a href="#aboutus">ABOUT US</a></li>
+          <li><a href="product.html">PRODUCTS</a></li>
+          <!--li><a href="#testimonial">TESTIMONIALS</a></li> -->
+          <!--<li><a href="">CONTACT US</a></li> -->
+          <li>
+            <a
+              href="#inquire"
+              style="
+                padding: 10px 20px;
+                border: 20px solid green;
+                background-color: green;
+                color: white;
+              "
+              >INQUIRE</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="container">
+      <div class="slider-wrapper">
+        <div class="slider">
+          <div class="slide">
+            <img id="slide-1" src="picture1.jpg" alt="image1" />
+            <div class="overlay-text">
+              <h2>SRI SHAKTHI GANAPATHI COTTON MILLS</h2>
+              <p>
+                Our premium Grey, White, and Rayon fabrics ensure strength,<br />
+                comfort, and long-lasting performance.
+              </p>
+              <button onclick="location.href='#aboutus'">Read More</button>
+
+            </div>
+          </div>
+
+          <div class="slide">
+            <img id="slide-2" src="picture2.jpeg" alt="image2" />
+            <div class="overlay-text" style="color: white">
+              <h2>SRI SHAKTHI GANAPATHI COTTON MILLS</h2>
+              <p>
+                Our premium Grey, White, and Rayon fabrics ensure strength,<br />
+                comfort, and long-lasting performance.
+              </p>
+              <button onclick="location.href='#aboutus'">Read More</button>
+
+            </div>
+          </div>
+
+          <div class="slide">
+            <img id="slide-3" src="picture.webp" alt="image3" />
+            <div class="overlay-text" style="color: black">
+              <h2>SRI SHAKTHI GANAPATHI COTTON MILLS</h2>
+              <p>
+                Our premium Grey, White, and Rayon fabrics ensure strength,<br />
+                comfort, and long-lasting performance.
+              </p>
+              <button onclick="location.href='#aboutus'">Read More</button>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <a href="#slide-1"></a>
+          <a href="#slide-2"></a>
+          <a href="#slide-3"></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="aboutus-container" id="aboutus">
+      <div class="aboutus-picture">
+        <img
+          src="aboutuspicture.jpg"
+          alt="Company Picture"
+          style="height: 85vh"
+        />
+      </div>
+      <div class="aboutus-text" style="padding-top: 120px">
+        <p style="font-size: 20px; color: green">About us</p>
+        <h2 style="font-size: 30px; padding-top: 10px">
+          Sri Shakthi Ganapathi Cotton Mills
+        </h2>
+        <p style="font-size: 18px; padding-top: 10px; padding-left: 15px">
+          Sri Shakthi Ganapathi Cotton Mills, based in Tirupur, Tamil Nadu, is a
+          trusted name in the textile industry, specializing in high-quality
+          cotton fabrics. With a commitment to excellence and durability, we
+          cater to a wide range of industries, ensuring premium fabrics for
+          diverse applications.
+        </p>
+        <h4 style="font-size: 20px; padding-top: 30px">Our Key Offerings</h4>
+        <ul style="font-size: 18px; padding-top: 10px; padding-left: 15px">
+          <li style="padding-top: 10px">
+            ✔️ Grey fabrics: Crafted for durability and strength.
+          </li>
+          <li style="padding-top: 10px">
+            ✔️ Drill fabrics: Ideal for garments, upholstery, and industrial
+            use.
+          </li>
+          <li style="padding-top: 10px">
+            ✔️ White fabrics: Processed for superior finish and versatility.
+          </li>
+          <li style="padding-top: 10px">
+            ✔️ Rayon fabrics: Smooth, breathable, and widely used in fashion and
+            home textiles.
+          </li>
+          <li style="padding-top: 10px">
+            ✔️ Customized fabric: Solutions tailored to meet specific industrial
+            and commercial requirements.
+          </li>
+        </ul>
+        <button onclick="location.href='#chooseus'">Explore more</button>
+      </div>
+    </div>
+    <!--
+    <div class="productlisting-container" id="products">
+      <h2 style="color: green; text-align: center; padding-top: 10px">
+        Our Products
+      </h2>
+      <div class="products-container">
+        <div class="product">
+          <img src="product1.jpg" alt="Product 1" />
+          <h3>Product 1</h3>
+          <p>$10.00</p>
+        </div>
+        <div class="product">
+          <img src="product2.jpg" alt="Product 2" />
+          <h3>Product 2</h3>
+          <p>$15.00</p>
+        </div>
+        <div class="product">
+          <img src="product3.jpg" alt="Product 3" />
+          <h3>Product 3</h3>
+          <p>$20.00</p>
+        </div>
+      </div>
+    </div>
+-->
+    <div
+      class="chooseus-container"
+      style="display: flex; align-items: center; justify-content: space-between" id="chooseus"
+    >
+      <div class="aboutus-text" style="flex: 1; padding: 50px">
+        <p style="font-size: 20px; color: green">Why choose us!</p>
+        <h2 style="font-size: 30px; padding-top: 10px">
+          Sri Shakthi Ganapathi Cotton Mills
+        </h2>
+        <p style="font-size: 18px; padding-top: 10px">
+          Our high-quality products have earned a strong reputation in the
+          market, making us a trusted choice for textile needs.
+        </p>
+        <p style="font-size: 18px; padding-top: 10px">
+          Sree Sakthi Textiles is a renowned textile mill based in Palladam,
+          Tiruppur, Tamil Nadu. <br />We specialize in producing a wide range of
+          fabrics, including cotton, silk, and blended textiles.
+        </p>
+        <h4 style="font-size: 20px; padding-top: 30px">Our Key Offerings</h4>
+        <ul style="list-style-type: none; padding: 0; margin-top: 15px">
+          <li style="font-size: 18px; padding: 5px 0">✅ Quality</li>
+          <br />
+          <li style="font-size: 18px; padding: 5px 0">✅ Services</li>
+          <br />
+          <li style="font-size: 18px; padding: 5px 0">✅ Expert Workers</li>
+          <br />
+          <li style="font-size: 18px; padding: 5px 0">✅ Trusted Products</li>
+          <br />
+          <li style="font-size: 18px; padding: 5px 0">✅ Best Support</li>
+        </ul>
+      </div>
+      <div class="chooseus-picture" style="flex: 1; text-align: right">
+        <img
+          src="chooseuspic.avif"
+          alt="Company Picture"
+          style="height: 85vh; max-width: 100%"
+        />
+      </div>
+    </div>
+
+
+
+    <div
+      id="inquire"
+      class="contact-container"
+      style="background-color: rgb(249, 248, 248)"
+    >
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        class="contact-left"
+        style="margin-left: -10%"
+      >
+        <div class="contact-left-title">
+          <h2>Get in touch</h2>
+          <hr />
+        </div>
+        <input
+          type="hidden"
+          name="access_key"
+          value="4a5e6450-d16b-42f2-9c0e-c9206b233103"
+        />
+        <input
+          type="text"
+          name="name"
+          placeholder="Enter name"
+          class="contact-inputs"
+          required
+        />
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter email"
+          class="contact-inputs"
+          required
+        />
+        <textarea
+          name="message"
+          placeholder="Your message"
+          class="contact-inputs"
+          required
+        ></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <div class="contact-right">
+        <!-- <img src="contact-image.png" alt="Contact Image" /> -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31333.142299366427!2d77.22174167633058!3d10.990312152452997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba9abc549499fe5%3A0x526becb7874af933!2sSakthi%20ganapathi%20cotton%20mills!5e0!3m2!1sen!2sin!4v1740928686033!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          style="
+            width: 600px;
+            height: 450px;
+            border: 0;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+          "
+        >
+        </iframe>
+      </div>
+    </div>
+    <script src="chatbot.js"></script>
+  </body>
+</html>

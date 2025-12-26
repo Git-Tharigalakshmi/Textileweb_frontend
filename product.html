@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            width: 250px;
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0;
+            color: #007BFF;
+        }
+
+        .product-card p {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Our Products</h2>
+
+    <div class="product-container" id="productList"></div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            fetchProducts();
+        });
+
+        async function fetchProducts() {
+            try {
+                let response = await fetch("http://127.0.0.1:5000/products");
+                let products = await response.json();
+                let productContainer = document.getElementById("productList");
+                productContainer.innerHTML = "";
+
+                if (!Array.isArray(products) || products.length === 0) {
+                    productContainer.innerHTML = "<p>No products available.</p>";
+                    return;
+                }
+
+                products.forEach(product => {
+                    let productCard = document.createElement("div");
+                    productCard.classList.add("product-card");
+
+                    let imgSrc = product.product_image ? `data:image/jpeg;base64,${product.product_image}` : "placeholder.jpg";
+
+                    productCard.innerHTML = `
+                        <img src="${imgSrc}" alt="Product Image">
+                        <h3>${product.product_name}</h3>
+                        <p>${product.description}</p>
+                        <p><strong>Category:</strong> ${product.category}</p>
+                    `;
+                    
+                    productContainer.appendChild(productCard);
+                });
+
+            } catch (error) {
+                console.error("Error fetching products:", error);
+                document.getElementById("productList").innerHTML = "<p>Error loading products.</p>";
+            }
+        }
+    </script>
+
+</body>
+</html>
